@@ -12,6 +12,7 @@ A collection of C++ solutions, indexed by problem number.
 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | [C++](0006_zigzag_conversion.cpp) |
 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [C++](0007_reverse_integer.cpp) |
 | [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | [C++](0008_string_to_integer_atoi.cpp) |
+| [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [C++](0009_palindrome_number.cpp) |
 
 Each file's comments describe its time and auxiliary-space complexity.
 
