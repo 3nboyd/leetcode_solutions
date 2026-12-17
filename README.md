@@ -14,6 +14,7 @@ A collection of C++ solutions, indexed by problem number.
 | [8. String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | [C++](0008_string_to_integer_atoi.cpp) |
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [C++](0009_palindrome_number.cpp) |
 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [C++](0010_regular_expression_matching.cpp) |
+| [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [C++](0011_container_with_most_water.cpp) |
 
 Each file's comments describe its time and auxiliary-space complexity.
 
