@@ -15,6 +15,7 @@ A collection of C++ solutions, indexed by problem number.
 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | [C++](0009_palindrome_number.cpp) |
 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [C++](0010_regular_expression_matching.cpp) |
 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [C++](0011_container_with_most_water.cpp) |
+| [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [C++](0012_integer_to_roman.cpp) |
 
 Each file's comments describe its time and auxiliary-space complexity.
 
