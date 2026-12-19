@@ -18,6 +18,7 @@ A collection of C++ solutions, indexed by problem number.
 | [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [C++](0012_integer_to_roman.cpp) |
 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [C++](0013_roman_to_integer.cpp) |
 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | [C++](0014_longest_common_prefix.cpp) |
+| [15. 3Sum](https://leetcode.com/problems/3sum/) | [C++](0015_3sum.cpp) |
 
 Each file's comments describe its time and auxiliary-space complexity.
 
