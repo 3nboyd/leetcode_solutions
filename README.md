@@ -16,6 +16,7 @@ A collection of C++ solutions, indexed by problem number.
 | [10. Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | [C++](0010_regular_expression_matching.cpp) |
 | [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | [C++](0011_container_with_most_water.cpp) |
 | [12. Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [C++](0012_integer_to_roman.cpp) |
+| [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [C++](0013_roman_to_integer.cpp) |
 
 Each file's comments describe its time and auxiliary-space complexity.
 
